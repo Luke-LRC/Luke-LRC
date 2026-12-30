@@ -5,7 +5,7 @@
 
 ## À propos de moi
 
-Salut, moi c’est **Luke** ! Je suis étudiant en **BTS SIO** et j’aimerais me spécialiser en **cybersécurité**.
+Salut, moi c’est **Luke** ! Je suis étudiant en **BTS SIO**.
 
 Ce qui m’intéresse, c’est de comprendre ce qui se passe derrière des gestes du quotidien. Quand quelqu’un rejoint une entreprise, par exemple, comment lui donner accès aux bons dossiers, et seulement à ceux dont il a besoin ?
 
@@ -19,18 +19,34 @@ Voici les sujets que je veux approfondir pendant mon BTS :
 - **Gestion des accès** — comprendre comment les comptes, les groupes et les droits s’articulent dans Active Directory.
 - **Support** — suivre une demande dans GLPI, du premier signalement à la résolution.
 
-## Mes idées de travaux pratiques
+## Mes projets réalisés
 
-| Projet à réaliser | Ce que je veux tester | Outils |
+### Administration systèmes
+
+| Projet | Réalisation | Technologies |
 | --- | --- | --- |
-| Premier jour dans l’équipe | Créer un compte de test et vérifier quels dossiers sont accessibles selon le groupe choisi. | Windows Server · Active Directory |
-| Un accès refusé | Simuler un problème de droits, ouvrir un ticket et rédiger une réponse claire pour l’utilisateur. | GLPI · Windows |
-| Un serveur sous surveillance | Écrire un script qui signale quand un disque manque d’espace. | PowerShell · Windows Server |
+| **Déploiement d’Active Directory** | Création d’un domaine et gestion des utilisateurs, des unités d’organisation (OU) et des stratégies de groupe (GPO). | Windows Server · Active Directory |
+| **Serveur de fichiers** | Configuration des dossiers partagés et des permissions d’accès par service. | SMB · NTFS · Active Directory |
+
+### Administration réseau
+
+| Projet | Réalisation | Technologies |
+| --- | --- | --- |
+| **Durcissement d’un serveur Linux** | Sécurisation des accès SSH et des services du serveur. | Debian · Fail2ban · SSH |
+| **Gestionnaire de mots de passe** | Hébergement d’un coffre-fort sécurisé avec Vaultwarden dans un conteneur Docker. | Vaultwarden · Docker |
+
+### Automatisation et support informatique
+
+| Projet | Réalisation | Technologies |
+| --- | --- | --- |
+| **Automatisation de l’onboarding** | Création automatique des comptes et attribution des droits d’accès aux nouveaux salariés. | PowerShell · Active Directory |
+| **Automatisation de l’offboarding** | Désactivation automatique des comptes au départ des salariés. | PowerShell |
+| **Mise en place d’un helpdesk** | Déploiement de GLPI pour gérer les tickets et suivre les incidents informatiques. | GLPI |
 
 ## Mes objectifs
 
 - [ ] Trouver une alternance en support ou en administration système.
-- [ ] Publier ici mes premiers travaux pratiques avec les étapes, les erreurs rencontrées et les solutions.
+- [ ] Documenter mes projets sur GitHub en détaillant les étapes, les difficultés rencontrées et les solutions.
 - [ ] Apprendre à repérer et à corriger les droits d’accès trop étendus.
 
 ## Échanger avec moi

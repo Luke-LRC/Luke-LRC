@@ -48,9 +48,3 @@ Voici les sujets que je veux approfondir pendant mon BTS :
 - [ ] Trouver une alternance en support ou en administration système.
 - [ ] Documenter mes projets sur GitHub en détaillant les étapes, les difficultés rencontrées et les solutions.
 - [ ] Apprendre à repérer et à corriger les droits d’accès trop étendus.
-
-## Échanger avec moi
-
-Tu travailles dans le support, les systèmes ou la cybersécurité ? J’aimerais savoir quelle mission tu confierais à un alternant pour sa première semaine.
-
-[Me laisser un message public sur GitHub](https://github.com/Luke-LRC/Luke-LRC/issues/new)
